@@ -1,0 +1,5 @@
+classification,Avg_PnL,Median_PnL,Total_Trades,Avg_Trade_Size,Avg_Fee
+Extreme Greed,25.42,0.0,6962,5660.27,0.98
+Fear,50.05,0.0,133871,5259.98,1.08
+Greed,87.89,0.0,36289,3182.88,0.67
+Neutral,22.23,0.0,7141,3058.85,1.22
